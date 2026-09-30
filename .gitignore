@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tooling
+.ruff_cache/
+.pytest_cache/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data: WESAD recordings and generated feature tables (see data/README.md)
+data/*
+!data/README.md
+
+# Training artefacts (checkpoints, plots, bootstrap scores)
+results/runs/
+*.h5
+*.npy

@@ -1,0 +1,19 @@
+model,feature_set,f1_mean,f1_std,acc_mean,acc_std
+Random Forest,complete,81.82,1.46,82.73,1.93
+AdaBoost,complete,75.33,3.09,75.83,1.62
+XGBoost,complete,74.98,6.68,76.82,7.04
+Neural Network,complete,75.19,9.27,75.70,10.05
+LSTM,complete,78.23,4.08,78.20,4.43
+GRU,complete,69.95,10.86,68.28,15.48
+BiLSTM,complete,80.48,7.71,77.60,9.88
+BiGRU,complete,75.56,14.06,75.10,13.25
+Subjective Neural Network,complete,82.05,4.41,82.57,4.44
+Random Forest,selected,79.90,5.16,82.54,4.75
+AdaBoost,selected,71.22,5.65,68.09,8.02
+XGBoost,selected,75.45,7.39,76.39,6.92
+Neural Network,selected,75.08,6.44,74.76,6.06
+LSTM,selected,77.36,11.53,78.09,11.49
+GRU,selected,79.96,3.63,81.06,4.01
+BiLSTM,selected,80.62,4.54,78.94,5.75
+BiGRU,selected,84.92,3.70,85.27,4.03
+Subjective Neural Network,selected,83.27,6.69,84.83,5.26
